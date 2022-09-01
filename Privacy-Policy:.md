@@ -4,13 +4,7 @@
 
 Dash Cam privacy policy:
 
-I am a firm believer of personal privacy and for that reason Dash Cam app doesn't not contain any ad's or any third party services that needs external connection. 
-
-Also, I am not interested in any of your personal or general information. So, I am not collecting or linking any information from this app to anything or anywhere.
-
-Did you enjoy my app, was this useful? If the answer is yes, I am happy too :)
-
-Thank you for downloading the app. Enjoy and drive safe.
+I am a firm believer of personal privacy and for that reason Dash Cam app does not collect or store any information specific to a user and also does not contain any ad's or any third party services that needs external connection 
 
 Regards
 Avish
