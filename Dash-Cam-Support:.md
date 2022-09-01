@@ -25,5 +25,5 @@ Future versions will add following:
  - Flip / select camera views.
  - Any user requested features.
    
-If you find any issues in the app or would like to request new feature or like to propose new design, please contact me at avinash.a@live.co.uk
+If you find any issues in the app or would like to request new feature or like to propose new design, please contact me at avish.support@icloud.com
 
