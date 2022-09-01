@@ -9,7 +9,7 @@ Hi,
 I wrote this app mainly to help individuals like me to use their iPhones as dash cam while on the move instead of spending a small fortune on additional hardware along with it's lengthy wires and occasional battery draining issues.
 
 Permissions:
- - Camera and Microphone access will be used only to record when app in use and user has pressed record button.
+ - Camera and Microphone access will be used only to record when app in use.
  - Photos permission will be used only to save your recording.
 
 Usage:
