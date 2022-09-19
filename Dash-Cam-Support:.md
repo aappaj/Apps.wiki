@@ -23,6 +23,7 @@ Usage:
  - In settings page you can select saved file format (MP4 [in case of non Apple products] or MOV [Apple products]).
  - Settings page also provide app version and build numbers along with links and information. 
  - App orientation, camera positions and window sizes are fixed in this version.
+ - Record button positions, microphone settings along with file and recording format settings are retained for future use.
 
 Future versions will add following:
  - GPS
