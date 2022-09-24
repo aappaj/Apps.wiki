@@ -17,7 +17,7 @@ Usage:
  - Touch anywhere on camera view to control record button position, turn on/off microphone and to access settings page.
  - During a recording if there is an interruption (like calls or texts etc.) then app stops and saves recording.
  - Recording gets stored in your photos app immediately after clicking stop.
- - Microphone can be turned off/on depending on your requirements (including in the mid recording).
+ - Microphone can be turned off/on depending on your requirements (including during recording).
  - In settings page you can select recording format (High Definition [HD] or Full High Definition [FHD]).
    Note: Enabling FHD results in large file sizes (mostly recommended for larger screen viewing).
  - In settings page you can select saved file format (MP4 [in case of non Apple products] or MOV [Apple products]).
