@@ -19,7 +19,7 @@ Usage:
  - Recording gets stored in your photos app immediately after clicking stop.
  - Microphone can be turned off/on depending on your requirements (including during recording).
  - In settings page you can select recording format (High Definition [HD] or Full High Definition [FHD]).
-   Note: Enabling FHD results in large file sizes (mostly recommended for larger screen viewing).
+      Note: Enabling FHD results in large file sizes (mostly recommended for larger screen viewing).
  - In settings page you can select saved file format (MP4 [in case of non Apple products] or MOV [Apple products]).
  - Settings page also provide app version and build numbers along with links and information. 
  - App orientation, camera positions and window sizes are fixed in this version.
