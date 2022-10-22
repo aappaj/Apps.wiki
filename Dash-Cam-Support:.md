@@ -28,7 +28,7 @@ Usage:
  - If you have less than 2 GB of memory currently then app at start provide a warning pop-up to notify you about this.
 
 Future versions will add following:
- - GPS
+ - GPS with Map view
  - Last parked location
  - Incident/event tagging
  - Windows size adjustments
