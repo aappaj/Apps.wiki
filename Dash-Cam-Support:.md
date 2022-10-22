@@ -14,9 +14,10 @@ Permissions:
 
 Usage:
  - Record your journey (no limit - as long as there is enough memory in your iPhone).
- - Touch anywhere on camera view to control record button position, turn on/off microphone and to access settings page.
+ - Touch anywhere on camera view to turn on/off microphone, access media (saved recordings) page and settings page.
  - During a recording if there is an interruption (like calls or texts etc.) then app stops and saves recording.
- - Recording gets stored in your photos app immediately after clicking stop.
+ - Recording gets stored in your app immediately after clicking stop.
+ - Saved recordings can be accessed via media page. You can view, share and delete individual recordings. 
  - Microphone can be turned off/on depending on your requirements (including during recording).
  - In settings page you can select recording format (High Definition [HD] or Full High Definition [FHD]).
       * Note: Enabling FHD results in large file sizes (mostly recommended for larger screen viewing).
@@ -24,17 +25,13 @@ Usage:
  - Settings page also provide app version and build numbers along with links and information. 
  - App orientation, camera positions and window sizes are fixed in this version.
  - Record button positions, microphone settings along with file and recording format settings are retained for future use.
+ - If you have less than 2 GB of memory currently then app at start provide a warning pop-up to notify you about this.
 
 Future versions will add following:
  - GPS
  - Last parked location
- - Video looping
- - Store files in cloud
- - Capture still images
- - Multiple orientation support
+ - Incident/event tagging
  - Windows size adjustments
- - Flip / select camera views
- - Any user requested features
 
 Thank you for downloading the app. Enjoy and drive safe.
    
