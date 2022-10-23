@@ -14,7 +14,7 @@ Permissions:
 
 Usage:
  - Record your journey (no limit - as long as there is enough memory in your iPhone).
- - Touch anywhere on camera view to turn on/off microphone, access media (saved recordings) page and settings page.
+ - Turn on/off microphone, access media (saved recordings) page and settings page.
  - During a recording if there is an interruption (like calls or texts etc.) then app stops and saves recording.
  - Recording gets stored in your app immediately after clicking stop.
  - Saved recordings can be accessed via media page. You can view, share and delete individual recordings. 
