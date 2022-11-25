@@ -22,6 +22,7 @@ Usage:
  - Select saved file format (MP4 [in case of non Apple products] or MOV [Apple products]).
  - Select button location position (left or right).
  - Select GPS speed in MPH or KPH.
+ - Dark and light mode support.
  - During recording if there is an interruption (like calls.) then app stops and saves recording.
  - Select recording format (High Definition [HD] or Full High Definition [FHD]).
       * Note: Enabling FHD results in larger file sizes.
