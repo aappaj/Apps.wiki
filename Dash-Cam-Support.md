@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/aappaj.png" width="100" height="100" />
+  <img src="https://github.com/aappaj.png" width="100" height="100" style="border-radius:50%" />
 </p>
 
 Welcome to the Dash Cam support:
