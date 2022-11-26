@@ -30,11 +30,7 @@ Usage:
  - Button positions, microphone, GPS and front camera view settings along with file and recording format settings are retained for       future use.
  - If you have less than 2 GB of memory currently then at start app displays a warning pop-up to notify you about this.
 
-Future versions will add following:
- - Last parked location
- - Windows size adjustments
-
 Thank you for downloading the app. Enjoy and drive safe.
    
-If you find any issues in the app or would like to request new feature or like to propose new design, please contact me at avish.support@icloud.com
+If you find any issues in the app or would like to request new feature, please contact me at avish.support@icloud.com
 
