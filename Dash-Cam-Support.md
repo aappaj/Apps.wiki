@@ -21,11 +21,13 @@ Usage:
  - Saved recordings can be accessed via media page. You can view, share and delete individual recordings.
  - Select saved file format (MP4 [in case of non Apple products] or MOV [Apple products]).
  - Select button location position (left or right).
+ - Timestamp saved with recording. 
  - Select GPS speed in MPH or KPH.
  - Dark and light mode support.
  - During recording if there is an interruption (like calls.) then app stops and saves recording.
  - Select recording format (High Definition [HD] or Full High Definition [FHD]).
       * Note: Enabling FHD results in larger file sizes.
+ - Option to auto-start recording.
  - Window sizes are fixed in this version.
  - Button positions, microphone, GPS and front camera view settings along with file and recording format settings are retained for       future use.
  - If you have less than 2 GB of memory currently then at start app displays a warning pop-up to notify you about this.
